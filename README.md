@@ -95,7 +95,7 @@ This handbook provides a quick and easy guide to creating videos with OpenAI's S
 ## Tools and Software
 
 - **[Sora by OpenAI - Product Information, Latest Updates, and Reviews](https://www.producthunt.com/products/sora-by-openai)** 📦
-OpenAI's Sora is an advanced text-to-video model designed to bridge the gap between textual prompts and video generation. By integrating audio capabilities, Sora enhances storytelling and creative expression, making it a pioneering tool in AI-driven video creation.
+OpenAI's Sora is an advanced text-to-video model designed to bridge the gap between textual prompts and video generation. By integrating audio capabilities, Sora enhances storytelling and creative expression, making it a pioneering tool in AI-driven video creation. Note: OpenAI discontinued the Sora web and app experiences on April 26, 2026 and the Sora API on September 24, 2026 ([details](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation)).
 - **[Early testers leak OpenAI's Sora video model, accusing the company of exploitation](https://alternativeto.net/news/2024/11/early-testers-leak-openai-s-sora-video-model-accusing-the-company-of-exploitation/)** 🕵️‍♂️
 A group of early testers has leaked OpenAI's Sora video model on HuggingFace, raising concerns about potential exploitation and misuse of the technology. This incident highlights the challenges in managing the release and security of advanced AI models.
 - **[Hailuo AI vs. Sora Comparison](https://sourceforge.net/software/compare/Hailuo-AI-vs-Sora-OpenAI/)** ⚖️
@@ -118,6 +118,8 @@ Gemini Omni is a free AI video generator powered by Google's omni-modal model, s
 
 - **[TubePrompter](https://tubeprompter.com)** 🎬
 TubePrompter is a free tool that converts YouTube, TikTok, and Instagram videos into optimized prompts for Sora and other AI video generators. It uses computer vision to analyze video frames and extract camera movements, color grading, and composition details for prompt generation.
+- **[ActLike AI](https://actlikeai.video/)** 🎭
+ActLike is a web app where you upload a photo of yourself and appear in short AI-generated video scenes, similar to the Cameo feature of the discontinued Sora app. Paid credit packs start at $3.49 for 15 credits.
 
 ## Slides and Presentations
 
