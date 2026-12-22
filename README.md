@@ -118,6 +118,8 @@ Gemini Omni is a free AI video generator powered by Google's omni-modal model, s
 
 - **[TubePrompter](https://tubeprompter.com)** 🎬
 TubePrompter is a free tool that converts YouTube, TikTok, and Instagram videos into optimized prompts for Sora and other AI video generators. It uses computer vision to analyze video frames and extract camera movements, color grading, and composition details for prompt generation.
+- **[Veselo AI](https://veselo.ai)** 🎬
+Veselo AI provides a Web Studio, unified REST API (https://veselo.ai/models), CLI (npx veselo-ai), and remote MCP server (https://veselo.ai/mcp) with 25 AI video generation models including Seedance, Kling, and Wan alongside image, audio, and LLM models.
 
 ## Slides and Presentations
 
