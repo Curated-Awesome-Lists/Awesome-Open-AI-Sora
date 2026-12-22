@@ -94,6 +94,7 @@ This handbook provides a quick and easy guide to creating videos with OpenAI's S
 
 ## Tools and Software
 
+- **[MakeAIVideo](https://makeaivideo.ai)** — Browser-based AI video generator for turning text scripts, prompts, and images into short-form and marketing videos.
 - **[Sora by OpenAI - Product Information, Latest Updates, and Reviews](https://www.producthunt.com/products/sora-by-openai)** 📦
 OpenAI's Sora is an advanced text-to-video model designed to bridge the gap between textual prompts and video generation. By integrating audio capabilities, Sora enhances storytelling and creative expression, making it a pioneering tool in AI-driven video creation.
 - **[Early testers leak OpenAI's Sora video model, accusing the company of exploitation](https://alternativeto.net/news/2024/11/early-testers-leak-openai-s-sora-video-model-accusing-the-company-of-exploitation/)** 🕵️‍♂️
