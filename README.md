@@ -108,6 +108,8 @@ OpenAI has officially launched Sora, its state-of-the-art text-to-video AI model
 Compare Kaiber, Runway, and OpenAI's Sora using this detailed chart. Assess each AI video generator's pricing, features, and user feedback to determine the best option for your video creation needs.
 - **[LTX Studio vs. Sora Comparison](https://sourceforge.net/software/compare/LTX-Studio-vs-Sora-OpenAI/)** 🔧
 Analyze how LTX Studio stacks up against OpenAI's Sora in this comparison. Evaluate the strengths and weaknesses of each AI video tool to choose the right software for your projects.
+- **[aivd.ai — Open AI Video Cost-Per-Second Benchmark & Multi-Model Workspace](https://aivd.ai/ai-video-pricing)** 🎬
+Compare per-second pricing across 37 AI video models (Sora 2, Seedance 2.6, Veo 3.1, Kling 4.5, Wan 3.0) with an open CSV dataset and pay-per-clip generation without monthly subscriptions.
 - **[The best new products in tech. - Product Hunt](https://www.producthunt.com/p/sora-by-openai/sora-by-openai-2)** 🛍️
 Discover OpenAI's Sora on Product Hunt, a leading platform for the latest tech innovations. Sora is highlighted as a pioneering text-to-video model that transforms textual prompts into engaging video content.
 - **[Seedance 2.0 AI Video — Free Online Sora Alternative](https://seedance2aivideo.app/)** 🎬
